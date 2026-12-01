@@ -1,6 +1,6 @@
 # Kurgan Oblast: catalogue of the laws published in 2026 (facts only, no law text)
 
-Законы 2026 · 12 versions, from 2026-03-06 (latest in force: 2026-11-27) · <http://publication.pravo.gov.ru/documents/block/region45>
+Законы 2026 · 13 versions, from 2026-03-06 (latest in force: 2026-11-30) · <http://publication.pravo.gov.ru/documents/block/region45>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -67,6 +67,9 @@
 | Закон № 64 | [64.md](64.md) | 1 | 2026-11-27 |
 | Закон № 65 | [65.md](65.md) | 1 | 2026-11-27 |
 | Закон № 66 | [66.md](66.md) | 1 | 2026-11-27 |
+| Закон № 67 | [67.md](67.md) | 1 | 2026-11-30 |
+| Закон № 68 | [68.md](68.md) | 1 | 2026-11-30 |
+| Закон № 69 | [69.md](69.md) | 1 | 2026-11-30 |
 | Закон № 7 | [7.md](7.md) | 1 | 2026-03-27 |
 | Закон № 8 | [8.md](8.md) | 1 | 2026-03-27 |
 | Закон № 9 | [9.md](9.md) | 1 | 2026-03-27 |
