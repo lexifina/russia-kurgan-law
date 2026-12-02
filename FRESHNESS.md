@@ -6,8 +6,8 @@ How global-law measures how current every country is: [global-law FRESHNESS.md](
 
 ### Kurgan Oblast: Official Internet Portal of Legal Information (region45) · `russia/kurgan/acts`
 
-- The official source last read and every act held here checked against it: **2026-12-01 05:42 UTC**.
-- Acts held here: 1 391; current at the source: 1 391; changed at the source since the version held here: 3; no longer at the source: 0.
+- The official source last read and every act held here checked against it: **2026-12-02 05:39 UTC**.
+- Acts held here: 1 394; current at the source: 1 394; changed at the source since the version held here: 0; no longer at the source: 0.
 - Not published: 0 (—); with no reason: 0.
 
 In detail: [monitoring/](monitoring/README.md). For programs: [data/checks/latest.json](data/checks/latest.json).
