@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T06:15:17Z",
+ "generated": "2026-12-04T06:15:37Z",
  "latest": {
   "pravo-kurgan|russia/kurgan/acts": {
    "attempt": 1,
@@ -12,43 +12,73 @@
     "sampled": 2
    },
    "census": {
-    "checked": 1394,
+    "checked": 1401,
     "current": 1394,
     "gone": 0,
     "held": 1394,
     "newest_in_repo": "2026-11-30",
-    "pending": 0,
+    "pending": 7,
     "repo": 1394,
-    "source_in_scope": 1394
+    "source_in_scope": 1401
    },
-   "check_id": "ru-pravo-kurgan-20261203T053619Z",
-   "commits": null,
+   "check_id": "ru-pravo-kurgan-20261204T053537Z",
+   "commits": {
+    "count": 2,
+    "from": "d36d68598983e4ee3a221f43394840b00e439e14",
+    "to": "ca180a57dca5a156025f281f778b648b0c5d6fe2"
+   },
    "corpus": "russia/kurgan/acts",
    "error": null,
-   "finished": "2026-12-03T05:36:55Z",
+   "finished": "2026-12-04T05:36:30Z",
    "flags": [],
    "gap": 0,
-   "note": "publication.pravo.gov.ru, block region45: 1394 law-type documents listed (every page read); 1394 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
-   "outcome": "no-change",
+   "note": "publication.pravo.gov.ru, block region45: 1401 law-type documents listed (every page read); 1394 held here; 7 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
+   "outcome": "changed",
    "published": {
-    "added": [],
+    "added": [
+     "4500202612030006",
+     "4500202612030007",
+     "4500202612030008",
+     "4500202612030009",
+     "4500202612030010",
+     "4500202612030011",
+     "4500202612030012"
+    ],
     "changed": [],
     "removed": []
    },
-   "requests": 10,
+   "requests": 11,
    "runner": "lawwatch russia (65e3dde363)",
    "schema": "lexifina-check/1",
    "seen": {
-    "added": [],
+    "added": [
+     "4500202612030006",
+     "4500202612030007",
+     "4500202612030008",
+     "4500202612030009",
+     "4500202612030010",
+     "4500202612030011",
+     "4500202612030012"
+    ],
     "changed": [],
     "removed": []
    },
-   "snapshot": "1394 law-type documents in block region45; newest published 2026-11-30",
+   "snapshot": "1401 law-type documents in block region45; newest published 2026-12-03",
    "source": "pravo-kurgan",
-   "started": "2026-12-03T05:36:19Z",
+   "started": "2026-12-04T05:35:37Z",
    "unexplained": 0,
    "update": {
-    "parts": []
+    "append": {
+     "commits": 1,
+     "corrections": null,
+     "extended_acts": [
+      "zakony-2026"
+     ],
+     "new_acts": []
+    },
+    "parts": [
+     "95-watch-20261204-001.json"
+    ]
    },
    "verify": {
     "cycle_days": 1,
@@ -57,7 +87,7 @@
     "method": "the portal's whole listing for the subject (read this check, every page) parsed by the builder (ru_catalogue.parse) and compared, publication day by publication day, with the corpus this repository is built from; each year's newest state rendered by the builder (gitlaw_common) against the files at the tip of main",
     "ok": true,
     "swept": 12,
-    "versions_checked": 222,
+    "versions_checked": 223,
     "versions_differ": 0
    }
   }
