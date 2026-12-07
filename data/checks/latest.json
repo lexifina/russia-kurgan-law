@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:21:44Z",
+ "generated": "2026-12-07T06:18:20Z",
  "latest": {
   "pravo-kurgan|russia/kurgan/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1401,
     "source_in_scope": 1401
    },
-   "check_id": "ru-pravo-kurgan-20261206T054713Z",
+   "check_id": "ru-pravo-kurgan-20261207T054251Z",
    "commits": null,
    "corpus": "russia/kurgan/acts",
    "error": null,
-   "finished": "2026-12-06T05:48:09Z",
+   "finished": "2026-12-07T05:43:28Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region45: 1401 law-type documents listed (every page read); 1401 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1401 law-type documents in block region45; newest published 2026-12-03",
    "source": "pravo-kurgan",
-   "started": "2026-12-06T05:47:13Z",
+   "started": "2026-12-07T05:42:51Z",
    "unexplained": 0,
    "update": {
     "parts": []
