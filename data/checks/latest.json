@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-18T23:43:32Z",
+ "generated": "2026-12-19T15:10:01Z",
  "latest": {
   "pravo-kurgan|russia/kurgan/acts": {
-   "attempt": 5,
+   "attempt": 7,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-kurgan-20261218T233909Z",
+   "check_id": "ru-pravo-kurgan-20261219T150515Z",
    "commits": null,
    "corpus": "russia/kurgan/acts",
    "error": "RuntimeError: russia-kurgan-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-18T23:39:10Z",
+   "finished": "2026-12-19T15:05:16Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-kurgan",
-   "started": "2026-12-18T23:39:09Z",
+   "started": "2026-12-19T15:05:15Z",
    "unexplained": 0,
    "verify": null
   }
